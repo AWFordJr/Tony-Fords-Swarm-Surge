@@ -1,0 +1,7 @@
+The End User License Agreement and related legal text in this repository were written at my request. This EULA has not been reviewed by a lawyer. It is not legal advice. I may have an attorney review it.
+
+Past GitHub copies of Tony Ford's Swarm Surge remain under the license that shipped with them. This repository previously used a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (not an OSI-approved open-source license, and not MIT).
+
+From version 1.5.4 the terms are the proprietary EULA in EULA.txt / LICENSE / LICENSE.txt: anyone, including businesses, may play and share it free; no modifications; no making money or profit of any kind; no sharing it with or inside paid content.
+
+— Anthony W. Ford, Jr. (Tony Ford)

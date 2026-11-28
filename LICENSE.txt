@@ -1,0 +1,20 @@
+Tony Ford's Swarm Surge — License
+Copyright © 2026 Anthony W. Ford, Jr. (Tony Ford). All rights reserved.
+
+My game is freeware. It is proprietary and is not open source.
+
+Anyone, including businesses, may download, use and share it free, as long as it is shared unchanged, complete, free, and with the EULA.
+
+You may not:
+- modify it, patch it, make derivative works, or share modified copies;
+- take credit for it, or present it as your own;
+- make money or any other profit of any kind from it (no selling, no paid downloads or access, no ads, donations or tips tied to it, no bundling with anything sold);
+- share it with, or include it inside, any paid content, product, service, membership or paywalled site, store or collection;
+- reverse engineer it or extract its art, audio, text or data;
+- remove credits, copyright notices or the EULA.
+
+The full terms are in EULA.txt.
+
+Third-party parts keep their own licenses: QR code library © Kazuhiko Arase (MIT) and Kokoro TTS voices (Apache-2.0).
+
+— Anthony W. Ford, Jr. (Tony Ford) · awfordjr@gmail.com · https://github.com/AWFordJr

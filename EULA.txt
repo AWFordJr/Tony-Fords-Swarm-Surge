@@ -1,0 +1,46 @@
+END USER LICENSE AGREEMENT
+Tony Ford's Swarm Surge
+Version 2 — effective 28 November 2026
+
+Please read this agreement before you install or play my game. By selecting "Accept", or by installing or using the game, you agree to these terms. If you do not agree, select "Decline" and do not install or use it.
+
+1. Who I am and what this is.
+Tony Ford's Swarm Surge (the "Game") is my game. I am Anthony W. Ford, Jr. (Tony Ford). The Game is freeware. It is proprietary and it is NOT open source. Copyright © 2026 Anthony W. Ford, Jr. (Tony Ford). All rights reserved. The Game is licensed to you, not sold.
+
+2. What you may do.
+Anyone, including businesses, schools and other organizations, may download, use and share the Game free of charge, as long as it is shared unchanged, complete, and free, together with this agreement.
+
+3. What you may not do.
+You may not, and you may not let anyone else:
+(a) modify, adapt, translate, patch, or create derivative works of the Game, or share modified copies;
+(b) take credit for the Game or present it as your own;
+(c) reverse engineer, decompile, or disassemble the Game, or extract or reuse its art, audio, text, data or other assets, except where the law expressly allows it;
+(d) make money or any other profit of any kind from the Game, including by selling it, charging for access or downloads, renting it, putting it behind ads, donations or tips tied to the Game, or bundling it with anything that is sold;
+(e) share the Game with, or include it inside, any paid content, paid product, paid service, paid membership or paywalled website, app store listing or collection;
+(f) remove or change any copyright notice, credit, or this agreement.
+
+4. No purchases.
+The Game is free. There are no in-game purchases, no ads, and no account to create. Holiday and trophy boosts are free gameplay rewards; there are no codes to buy.
+
+5. Privacy.
+My game works offline and does not need the Internet. It does not collect personal information. "Share anonymous stats" in Settings is OFF by default. If you turn it on, the Game keeps anonymous crash and error reports and simple run facts (for example version, platform type, hour-rounded time, wave, score and length), plus feedback you choose to send, on your device. It never records names, accounts, IP addresses, device IDs, your save, or your Adaptive Difficulty profile. If you choose "Send via email" on the feedback screen, your own mail app opens with your message; nothing is sent unless you press Send there.
+
+6. Parental guidance.
+The Game has stylized action and combat. A parent or guardian should decide whether it suits a particular child.
+
+7. No warranty.
+THE GAME IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. YOU USE IT AT YOUR OWN RISK. I DO NOT PROMISE THAT IT WILL BE UNINTERRUPTED OR ERROR-FREE.
+
+8. Limitation of liability.
+TO THE MAXIMUM EXTENT ALLOWED BY LAW, I, ANTHONY W. FORD, JR. (TONY FORD), AM NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS OR GOODWILL, ARISING FROM THIS AGREEMENT OR THE GAME. MY TOTAL LIABILITY IS LIMITED TO WHAT YOU PAID FOR THE GAME, WHICH IS ZERO. SOME PLACES DO NOT ALLOW THESE LIMITS; THERE THEY APPLY AS FAR AS THE LAW ALLOWS.
+
+9. Ending this agreement.
+This agreement lasts until it ends. It will terminate automatically if you break it. Then you must stop using the Game and delete your copies. Sections 3, 7, 8, 9 and 10 continue after it ends.
+
+10. Severability and contact.
+If part of this agreement cannot be enforced, the rest still applies. Questions: awfordjr@gmail.com or https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/issues
+
+11. Third-party parts.
+The Game includes a QR code library by Kazuhiko Arase (MIT License) and uses voices made with Kokoro text-to-speech (Apache License 2.0). Those licenses cover only those parts.
+
+© 2026 Anthony W. Ford, Jr. (Tony Ford). All rights reserved.

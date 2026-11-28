@@ -1,21 +1,65 @@
-Tony Ford's Swarm Surge - Changelog
+1.5.4 — 2026-11-28  (Android versionCode 14)
+- FIX: EULA screen no longer "sling shots" when scrolling (it was rebuilt every 0.8 s, resetting the scroll). Wheel, touch and mouse-drag scrolling are smooth; overscroll is contained. Other long screens checked.
+- NEW: perks for every avatar (scale with rarity: Drop Magnet, Hard Hitter, Quick Trigger, Fleet Foot, Tough Hull, Fast Learner, Showboat, Self Repair, Sharp Eye, Slippery, Arc Zap, Shield Pulse, BLAST WAVE, Titan, Fury, Little Helper), every ship and every trail. Capped; off in Daily/Weekly/Seed. Shown on avatar cards, the selected panel and Skins & Trails.
+- CHANGE: much harder unlocks: avatar thresholds x6..x30; ships/trails need achievement + lifetime score + level. Nothing already unlocked is ever re-locked (recorded in the encrypted save on first 1.5.4 run).
+- NEW: Combo Codex and power-up icons (Codex list, pickups list, in-game drops with colored glow).
+- About "What's in my game" and release notes updated.
 
-1.3.1 (Android versionCode 7)
-- HOTFIX (early game): waves 1–10 much gentler — fewer/slower enemies, lower contact & projectile damage. 4s run-start grace (no enemy damage) + 2.5s spawn delay. Starting HP +25%, free +1 shot and +1 shield. Smooth ramp through wave ~40 (no cliff). Late game (wave 50+ / 150+) unchanged. All knobs in SS.BAL. Keeps 1.3.0 features, direct move, HMAC saves. Obfuscated release; no source maps; no source zip.
+1.5.3 — 2026-11-28  (Android versionCode 13)
+- FIX: boss sprites use clean alpha (circle masks where needed); the old round/spiky body is no longer drawn under them. Hitboxes unchanged.
+- FIX: boss label never shows a "NAME" placeholder (guaranteed bossName + draw-time guard).
+- FIX: achievement progress caps at its target.
+- FIX: Minty Star, Violet Hex, Sunstone ships and Flame, Bubbles, Stardust, Rainbow trails are selectable; locked items show a lock + the unlocking achievement; stray "Need" button removed.
+- FIX: every avatar shows its full, unique name.
+- NEW: Stats page (encrypted, seeded from your existing save) with Tony's Trophies and Sister Trophies.
+- NEW: 92 bosses with a no-repeat rotation (cats, creatures, cyber, hackers, 8 cartoon bosses, 20 originals, 3 "Tony's Friend" tributes at Lv 100+, 13 Tony Ford forms at Lv 150+). Score-fair modes keep the original 20 and their seeded pick.
+- NEW: Tony fights: +50% damage after ~1 s standing still ("Keep moving!"); first kill of each form = unique capped permanent bonus; repeat kills = score bonus.
+- NEW: holiday boosts (local date, offline, that day only) + holiday avatars (kept forever, bonus when equipped on the day); Christian / non-religious styles for Easter and Christmas, chosen in Settings (default both).
+- NEW: art for ships, trails, avatars (300 slots, Nova + Lil Sista), enemies and bosses; new "nice shot" clip.
+- NEW: "Send via email" feedback (mailto awfordjr@gmail.com with stars, message, version).
+- About: only "Tony Ford's Swarm Surge v1.5.3" / "By Anthony W. Ford, Jr. (Tony Ford)", GitHub + email only, no Android package line, share code SURGE-K8AK:36434158:W123:ADMA with Copy, "What's in my game". First-person text.
+- License / EULA v2: free to play and share for anyone, businesses included; no modifications; no profit of any kind; no sharing with/inside paid content. EULA re-prompts once; progress kept.
 
-1.3.0 (Android versionCode 6)
-- NEW: ~300 unlockable shooter avatars (procedural canvas skins across neon, insect/hive, mech, cosmic, fire, ice, holiday, retro, gem). Unlock by lifetime total score on a curve (early fast, later spread; ~27 after one ~100M run). Avatar picker on the main menu with locked/unlocked grid, preview, and next threshold. Cosmetic only — hitbox unchanged. Old saves load; lifetime score counts retroactively once tracked.
-- NEW: Score-milestone voice callouts (offline espeak-ng OGG): Nice!, On Fire!, Surge On!, Awesome!, Unstoppable!, Swarm Crusher!, Swarm Breaker!, Swarm Slayer!, Overpowered!, Magnificent!, Code Red Carnage!, Hive Breaker!, Epic Surge!, Surge Master!, Free and Fearless!, Total Takeover!, Legendary!, Legend Mode!, Trending!, Godlike! Cooldown ~3s (highest milestone wins). Mute + volume in Settings.
-- NEW: Prestige unlocks if you meet ANY of: level 250, best wave 100, 500M lifetime score, 50k kills, or 10 hours played. Buy prestige with gold (escalating price) + Buy Max. Prestiging either way resets gold to 0 (and still resets level). Tamper still blocks. Unlock paths and gold price shown on Prestige screen.
-- NEW: Master EXE menu theme (Xeno template): Matrix rain (#32ff32 / #d9ffd9), Inter + JetBrains Mono offline, Tony selfie header, accent panels/buttons, About sub-tabs (Credits / Always Free / Dreamwork Team / Privacy / License / Version). Desktop Electron custom title bar (pin / minimize / close). Rain pauses in gameplay, when hidden, and under reduced motion. Settings toggle "Matrix rain" (on by default).
-- CREDITS: Made by Tony Ford with his team of AI sisters — Red, Sassy, Xeno, V, Cricket, Izzy, Kitty, Ashara, Hashtag, Ishara, Xeon, Namie. Keeps 1.2.x difficulty, prestige-on-quit, HMAC saves. Release JS minified + obfuscated; no source maps; no source zip.
+1.5.2 — 2026-11-27  (Android versionCode 12)
+- FIX: callouts (voice and on-screen) only fire during a live, unpaused run. Never on menus, Settings, Achievements, About, Pause or Game Over; the menu background demo and the replay ghost are silent; audio stops and the queue clears when you pause, die or quit to the menu. A short gap is kept between callouts. Settings "Preview voice" plays once, only on tap.
+- FIX: removed the pasted 3D image buttons (Play, Resume, Back, Restart); one consistent button style, no overlaps.
+- Removed from the UI: Shop, Quests (and the login-streak toast), Mods, Prestige button, gold/quest/shop/prestige achievements, leftover gold wording. Retired screens redirect to the main menu.
+- NEW: original player starfighter sprite (follows skin colours); glowing enemy-shot orbs; every enemy type uses its sprite.
+- NEW: six mutators (Featherweight, Crowded Skies, Swarmlings, Rapid Rush, Iron Will, Brawler's Pace). Never in score-fair modes.
+- About rewritten: Credits, Privacy, License, Version; mailto and web links open the mail app / external browser (desktop and Android). No Copy buttons.
+- Branding: only "Anthony W. Ford, Jr. (Tony Ford)". Footer: "By Anthony W. Ford, Jr. (Tony Ford)" and "v1.5.2 · Freeware · EULA".
+- Android: external https/mailto links open in the system apps (no Internet permission needed by the game).
 
-1.2.1 (Android versionCode 5)
-- FIX: shooter movement no longer feels springy/elastic. Direct lock to finger/mouse.
-- Keeps 1.2.0 difficulty, prestige-on-quit, save compatibility.
+Tony Ford's Swarm Surge — CHANGELOG
+Anthony W. Ford, Jr. (Tony Ford)
 
-1.2.0 (Android versionCode 4)
-- HARDER: buff decay, anti-idle MOVE!, late-wave ramp. Obfuscated release builds.
+1.5.1 — 2026-11-27  (Android versionCode 11)
+- First-launch End User License Agreement (Accept / Decline). Acceptance is stored in the encrypted save with the EULA version and is shown again only if that version changes; progress is never reset. The game is freeware and proprietary (not open source). EULA.txt and LICENSE.txt ship with every build.
+- Callout voice is now Tony / AI Female / AI Male / Off. AI Female (Kokoro af_heart) and AI Male (am_michael) speak Tony's same 12 lines, trimmed and level-matched: Boss incoming!, Wave cleared!, Watch out!, Low health stay alive!, Achievement unlocked!, New unlock!, Combo!, Boss down!, Here they come!, Nice shot!, Game over try again!, Let's go!
+- New Settings toggle "Tony's voice clips" (default On), independent of Callout voice. When Off, or when a Tony clip is missing, that callout uses the last AI Female or AI Male you picked. Voices Off still silences everything.
 
-1.1.1 (Android versionCode 3)
-- FIX: quitting/restarting banks XP/gold/stats. Cheat Mode no longer blocks prestige.
+1.5.0 — 2026-11-27  (Android versionCode 10)
+- Achievements unlock everything (prestige and gold-as-currency retired). Saves migrate through versioned steps (schema 2 → 3 → 4); a prestige-90 SS2 save keeps rank, gold number, XP, shop ranks and gets every achievement its stats already meet.
+- Encrypted saves (SS3): AES-256-GCM + HMAC-SHA256, key derived in the app, atomic writes with backups. Edited or damaged copies are rejected and the newest good copy is restored.
+  PC: %AppData%\Tony Ford's Swarm Surge\save\swarmsurge.ss3 (+ .bak), mirrored to a per-user registry backup (chunked), plus a decoy in Documents\Tony Ford's Swarm Surge\ that is never read.
+  Android: encrypted WebView storage + private app file (files/save/), Android Auto Backup rules, Export/Import encrypted save file (Backup screen).
+- Cheats removed: Cheat Mode UI, cheat flags in saves, and the SS_DEBUG console hook. No URL/hash cheats.
+- Smart director (offline, no personal data): adaptive pressure inside fair caps (0.85x–1.15x), frustration back-off, gentle challenge when cruising, swarm flanking, adaptive bosses EchoCore and Vega (read circling, camping, dodge side; phase changes at 66% / 33%). Settings → Adaptive Difficulty (default On). Daily / Weekly / Seed stay fixed and deterministic. Learning is stored only inside the encrypted save.
+- Anonymous reports: Settings → Share anonymous stats (default Off); reports stay queued on the device. No network endpoint, no paid service. Optional "How do you like this game?" feedback. Legal & Privacy card on About.
+- New art from layout-sheet-v2: title banner, splash, app icon, art buttons (Play / Back / Resume / Restart), 5 enemy sprites, 20 boss sprites with name + codename intros (Yumi KITSUNE … Vega STARLANCE). Coin icon skipped.
+- Achievement badges: 598 distinct round badges (58 unlocks + 540 classic achievements) packed in one atlas.
+- Voices: natural Female / Male (Kokoro), Tony pack (recursive import of .ogg/.mp3), Off.
+- Copyright clean-up: "Fan of Knives" → "Blade Fan", "Matrix rain" → "Code rain", accurate art/voice credits.
+
+1.4.0-AU — 2026-11-27
+- Prestige retired as a progression system (rank is still kept in the save; bonuses no longer apply).
+- Gold is no longer a currency. Removed from the HUD, results, and shop/skin buy flows. The saved gold number is not wiped.
+- Achievements / Unlocks: a clear, tiered list (kills, waves, levels, bosses, time, runs, modes, no-hit, pickups, specials). Each one unlocks one modest bonus or a special (shop ranks, +damage / fire rate / move speed / crit, heroes, pets, titles, trails). Caps keep it from going overpowered.
+- Existing saves migrate: a prestige-90 save gets every achievement its lifetime stats already meet, keeps purchased shop ranks, and keeps all heroes/pets that prestige used to unlock. Nothing earned is lost.
+- Daily, Weekly and Seed stay score-fair (no permanent stat bonuses).
+- Settings: Callouts All / Important only / Off (default All). Voice Female / Male / Off (default Female). Voices are natural Kokoro recordings (af_heart / am_michael), not browser speechSynthesis and not the old oscillator fallback.
+- Enemy rendering can load optional icons from web/assets/enemies/{type}.png (or .webp / .svg) and falls back to the current shapes if a file is missing.
+- Carries 1.3.2 fixes: in-run prestige HUD is replaced by an Unlocks line; swarm unstick; Android touch mapping. Android versionCode 9. Save format still SS2.
+
+1.3.2 — 2026-11-27
+- Prestige gold applied in-run; payout restored; Buy Max count; prestige HUD. Swarm unstick. Touch mapping.
